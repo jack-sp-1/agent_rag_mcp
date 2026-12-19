@@ -1,0 +1,7 @@
+Apache Spark is a distributed data processing engine.
+Spark applications consist of drivers and executors.
+Shuffle occurs when data needs to move across partitions.
+Data skew occurs when some partitions contain significantly
+more data than others.
+Spark Structured Streaming supports incremental processing
+of streaming data.

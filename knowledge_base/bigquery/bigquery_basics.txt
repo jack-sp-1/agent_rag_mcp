@@ -1,0 +1,5 @@
+Google BigQuery is a serverless data warehouse.
+Partitioning divides a table into smaller logical segments.
+Clustering organizes data based on selected columns.
+Partition pruning reduces the amount of data scanned.
+Query cost can be influenced by the amount of data processed.

@@ -1,0 +1,6 @@
+Apache Kafka is a distributed event streaming platform.
+Kafka topics contain partitions.
+Each partition is an ordered sequence of records.
+Consumer groups allow multiple consumers to process partitions.
+Consumer lag measures the difference between the latest
+available offset and the committed consumer offset.
