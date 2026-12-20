@@ -5,3 +5,5 @@ Data skew occurs when some partitions contain significantly
 more data than others.
 Spark Structured Streaming supports incremental processing
 of streaming data.
+
+
